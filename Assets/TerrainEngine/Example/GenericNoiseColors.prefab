@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400010}
+  - 114: {fileID: 11400008}
+  - 114: {fileID: 11400006}
+  - 114: {fileID: 11400004}
+  - 114: {fileID: 11400002}
+  - 114: {fileID: 11400000}
+  - 114: {fileID: 11400012}
+  - 114: {fileID: 11400014}
+  - 114: {fileID: 11400016}
+  m_Layer: 0
+  m_Name: GenericNoiseColors
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -18.1686096, y: 2.22255349, z: 5.06114483}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Sand
+  AllowedFaces: 000102
+  NoiseMin: {r: .592156887, g: .525490224, b: .20784314, a: 0}
+  NormalColor: {r: .929411769, g: .886274517, b: .68235296, a: 0}
+  NoiseMax: {r: .749019623, g: .678431392, b: .337254912, a: 0}
+  NoiseDetail: 400
+  UseY: 0
+--- !u!114 &11400002
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Dirt
+  AllowedFaces: 000102
+  NoiseMin: {r: .156862751, g: .0784313753, b: 0, a: 0}
+  NormalColor: {r: .345098048, g: .172549024, b: 0, a: 0}
+  NoiseMax: {r: .4627451, g: .23137255, b: 0, a: 0}
+  NoiseDetail: 100
+  UseY: 0
+--- !u!114 &11400004
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Snow
+  AllowedFaces: 000102
+  NoiseMin: {r: .215686277, g: .996078432, b: .929411769, a: 0}
+  NormalColor: {r: .80392158, g: .996078432, b: .988235295, a: 0}
+  NoiseMax: {r: .0823529437, g: .356862754, b: .00392156886, a: 0}
+  NoiseDetail: 200
+  UseY: 0
+--- !u!114 &11400006
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Flore
+  AllowedFaces: 000102
+  NoiseMin: {r: .929411769, g: .145098045, b: .886274517, a: 0}
+  NormalColor: {r: .0549019612, g: .898039222, b: .152941182, a: 0}
+  NoiseMax: {r: .87843138, g: .470588237, b: .0901960805, a: 0}
+  NoiseDetail: 300
+  UseY: 0
+--- !u!114 &11400008
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Leaves
+  AllowedFaces: 000102
+  NoiseMin: {r: .248551041, g: .397058845, b: .0788278654, a: 0}
+  NormalColor: {r: .198096886, g: .29411763, b: .0540657379, a: 0}
+  NoiseMax: {r: .156294823, g: .25, b: .0477941185, a: 0}
+  NoiseDetail: 1
+  UseY: 1
+--- !u!114 &11400010
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Grass
+  AllowedFaces: 000102
+  NoiseMin: {r: 1, g: .944055915, b: 0, a: 0}
+  NormalColor: {r: .0842916593, g: .395522416, b: 0, a: 0}
+  NoiseMax: {r: 0, g: .470588237, b: .0576765388, a: 0}
+  NoiseDetail: 600
+  UseY: 0
+--- !u!114 &11400012
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Wood
+  AllowedFaces: 000102
+  NoiseMin: {r: .156862751, g: .0784313753, b: 0, a: 0}
+  NormalColor: {r: .279411793, g: .139705896, b: 0, a: 0}
+  NoiseMax: {r: .272058845, g: .136029422, b: 0, a: 0}
+  NoiseDetail: 1
+  UseY: 1
+--- !u!114 &11400014
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: LavaRock
+  AllowedFaces: 000102
+  NoiseMin: {r: .338235319, g: 0, b: 0, a: 0}
+  NormalColor: {r: .213235319, g: .213235319, b: .213235319, a: 0}
+  NoiseMax: {r: 0, g: 0, b: 0, a: 0}
+  NoiseDetail: 10
+  UseY: 1
+--- !u!114 &11400016
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326453afeac38c945a5aa8c3f6e2ded5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Canyon
+  AllowedFaces: 000102
+  NoiseMin: {r: 1, g: 1, b: 1, a: 0}
+  NormalColor: {r: .501960814, g: .501960814, b: .501960814, a: 0}
+  NoiseMax: {r: .219607845, g: .219607845, b: .219607845, a: 0}
+  NoiseDetail: 30
+  UseY: 1
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

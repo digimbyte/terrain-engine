@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<HeightNoisesContainer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Windows>
+    <NoiseWindow>
+      <UniqueId>11</UniqueId>
+      <Name>HeightMapOutput</Name>
+      <Title />
+      <Position>
+        <x>182</x>
+        <y>336</y>
+        <position>
+          <x>182</x>
+          <y>336</y>
+        </position>
+        <center>
+          <x>242</x>
+          <y>366</y>
+        </center>
+        <min>
+          <x>182</x>
+          <y>336</y>
+        </min>
+        <max>
+          <x>302</x>
+          <y>396</y>
+        </max>
+        <width>120</width>
+        <height>60</height>
+        <size>
+          <x>120</x>
+          <y>60</y>
+        </size>
+        <xMin>182</xMin>
+        <yMin>336</yMin>
+        <xMax>302</xMax>
+        <yMax>396</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Input</Name>
+          <Value>15</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>12</UniqueId>
+      <Name>VoxelTypeOutput</Name>
+      <Title />
+      <Position>
+        <x>172</x>
+        <y>598</y>
+        <position>
+          <x>172</x>
+          <y>598</y>
+        </position>
+        <center>
+          <x>232</x>
+          <y>618</y>
+        </center>
+        <min>
+          <x>172</x>
+          <y>598</y>
+        </min>
+        <max>
+          <x>292</x>
+          <y>638</y>
+        </max>
+        <width>120</width>
+        <height>40</height>
+        <size>
+          <x>120</x>
+          <y>40</y>
+        </size>
+        <xMin>172</xMin>
+        <yMin>598</yMin>
+        <xMax>292</xMax>
+        <yMax>638</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Input</Name>
+          <Value>16</Value>
+          <ValueType>VOXELMODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>13</UniqueId>
+      <Name>NoiseSelecter</Name>
+      <Title />
+      <Position>
+        <x>553</x>
+        <y>271</y>
+        <position>
+          <x>553</x>
+          <y>271</y>
+        </position>
+        <center>
+          <x>651.5</x>
+          <y>341</y>
+        </center>
+        <min>
+          <x>553</x>
+          <y>271</y>
+        </min>
+        <max>
+          <x>750</x>
+          <y>411</y>
+        </max>
+        <width>197</width>
+        <height>140</height>
+        <size>
+          <x>197</x>
+          <y>140</y>
+        </size>
+        <xMin>553</xMin>
+        <yMin>271</yMin>
+        <xMax>750</xMax>
+        <yMax>411</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>SourceModule</Name>
+          <Value>17</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Noises</Name>
+          <Value />
+          <ValueType>NOISENAME</ValueType>
+          <Names>
+            <NoiseNameValues>
+              <Name>Desert</Name>
+              <MinNoise>-1</MinNoise>
+              <MaxNoise>0.1</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>20</ModuleId>
+            </NoiseNameValues>
+            <NoiseNameValues>
+              <Name>Mountains</Name>
+              <MinNoise>0.1</MinNoise>
+              <MaxNoise>-1</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>19</ModuleId>
+            </NoiseNameValues>
+          </Names>
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>14</UniqueId>
+      <Name>NoiseSelecter</Name>
+      <Title />
+      <Position>
+        <x>551</x>
+        <y>526</y>
+        <position>
+          <x>551</x>
+          <y>526</y>
+        </position>
+        <center>
+          <x>649.5</x>
+          <y>596</y>
+        </center>
+        <min>
+          <x>551</x>
+          <y>526</y>
+        </min>
+        <max>
+          <x>748</x>
+          <y>666</y>
+        </max>
+        <width>197</width>
+        <height>140</height>
+        <size>
+          <x>197</x>
+          <y>140</y>
+        </size>
+        <xMin>551</xMin>
+        <yMin>526</yMin>
+        <xMax>748</xMax>
+        <yMax>666</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>SourceModule</Name>
+          <Value>17</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Noises</Name>
+          <Value />
+          <ValueType>NOISENAME</ValueType>
+          <Names>
+            <NoiseNameValues>
+              <Name>Desert</Name>
+              <MinNoise>0</MinNoise>
+              <MaxNoise>0</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>22</ModuleId>
+            </NoiseNameValues>
+            <NoiseNameValues>
+              <Name>Mountains</Name>
+              <MinNoise>0</MinNoise>
+              <MaxNoise>0</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>21</ModuleId>
+            </NoiseNameValues>
+          </Names>
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>15</UniqueId>
+      <Name>Add</Name>
+      <Title />
+      <Position>
+        <x>340</x>
+        <y>395</y>
+        <position>
+          <x>340</x>
+          <y>395</y>
+        </position>
+        <center>
+          <x>400</x>
+          <y>425</y>
+        </center>
+        <min>
+          <x>340</x>
+          <y>395</y>
+        </min>
+        <max>
+          <x>460</x>
+          <y>455</y>
+        </max>
+        <width>120</width>
+        <height>60</height>
+        <size>
+          <x>120</x>
+          <y>60</y>
+        </size>
+        <xMin>340</xMin>
+        <yMin>395</yMin>
+        <xMax>460</xMax>
+        <yMax>455</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>SourceModule1</Name>
+          <Value>13</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>SourceModule2</Name>
+          <Value>14</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>16</UniqueId>
+      <Name>BiomeSelecter</Name>
+      <Title />
+      <Position>
+        <x>311</x>
+        <y>731</y>
+        <position>
+          <x>311</x>
+          <y>731</y>
+        </position>
+        <center>
+          <x>371</x>
+          <y>790.5</y>
+        </center>
+        <min>
+          <x>311</x>
+          <y>731</y>
+        </min>
+        <max>
+          <x>431</x>
+          <y>850</y>
+        </max>
+        <width>120</width>
+        <height>119</height>
+        <size>
+          <x>120</x>
+          <y>119</y>
+        </size>
+        <xMin>311</xMin>
+        <yMin>731</yMin>
+        <xMax>431</xMax>
+        <yMax>850</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Names</Name>
+          <Value />
+          <ValueType>NOISENAME</ValueType>
+          <Names>
+            <NoiseNameValues>
+              <Name>Desert</Name>
+              <MinNoise>0</MinNoise>
+              <MaxNoise>0</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>24</ModuleId>
+            </NoiseNameValues>
+            <NoiseNameValues>
+              <Name>Mountains</Name>
+              <MinNoise>0</MinNoise>
+              <MaxNoise>0</MaxNoise>
+              <Alpha>0.5</Alpha>
+              <ModuleId>23</ModuleId>
+            </NoiseNameValues>
+          </Names>
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>FalseOutput</Name>
+          <Value>0</Value>
+          <ValueType>VOXELMODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>17</UniqueId>
+      <Name>Cache</Name>
+      <Title />
+      <Position>
+        <x>856</x>
+        <y>468</y>
+        <position>
+          <x>856</x>
+          <y>468</y>
+        </position>
+        <center>
+          <x>916</x>
+          <y>498</y>
+        </center>
+        <min>
+          <x>856</x>
+          <y>468</y>
+        </min>
+        <max>
+          <x>976</x>
+          <y>528</y>
+        </max>
+        <width>120</width>
+        <height>60</height>
+        <size>
+          <x>120</x>
+          <y>60</y>
+        </size>
+        <xMin>856</xMin>
+        <yMin>468</yMin>
+        <xMax>976</xMax>
+        <yMax>528</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>SourceModule</Name>
+          <Value>18</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>18</UniqueId>
+      <Name>FastNoise</Name>
+      <Title />
+      <Position>
+        <x>1083</x>
+        <y>456</y>
+        <position>
+          <x>1083</x>
+          <y>456</y>
+        </position>
+        <center>
+          <x>1169</x>
+          <y>551</y>
+        </center>
+        <min>
+          <x>1083</x>
+          <y>456</y>
+        </min>
+        <max>
+          <x>1255</x>
+          <y>646</y>
+        </max>
+        <width>172</width>
+        <height>190</height>
+        <size>
+          <x>172</x>
+          <y>190</y>
+        </size>
+        <xMin>1083</xMin>
+        <yMin>456</yMin>
+        <xMax>1255</xMax>
+        <yMax>646</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Frequency</Name>
+          <Value>0.01</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Persistence</Name>
+          <Value>0.5</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>NoiseQuality</Name>
+          <Value>1</Value>
+          <ValueType>ENUM</ValueType>
+          <EnumValues>
+            <string>Low</string>
+            <string>Standard</string>
+            <string>High</string>
+          </EnumValues>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Lacunarity</Name>
+          <Value>2</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Seed</Name>
+          <Value>0</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>OctaveCount</Name>
+          <Value>1</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>19</UniqueId>
+      <Name>RidgedMultifractal</Name>
+      <Title />
+      <Position>
+        <x>1328</x>
+        <y>175</y>
+        <position>
+          <x>1328</x>
+          <y>175</y>
+        </position>
+        <center>
+          <x>1414</x>
+          <y>261</y>
+        </center>
+        <min>
+          <x>1328</x>
+          <y>175</y>
+        </min>
+        <max>
+          <x>1500</x>
+          <y>347</y>
+        </max>
+        <width>172</width>
+        <height>172</height>
+        <size>
+          <x>172</x>
+          <y>172</y>
+        </size>
+        <xMin>1328</xMin>
+        <yMin>175</yMin>
+        <xMax>1500</xMax>
+        <yMax>347</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Frequency</Name>
+          <Value>0.001</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>NoiseQuality</Name>
+          <Value>0</Value>
+          <ValueType>ENUM</ValueType>
+          <EnumValues>
+            <string>Low</string>
+            <string>Standard</string>
+            <string>High</string>
+          </EnumValues>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Seed</Name>
+          <Value>0</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Lacunarity</Name>
+          <Value>2</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>OctaveCount</Name>
+          <Value>6</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>20</UniqueId>
+      <Name>Gabor</Name>
+      <Title />
+      <Position>
+        <x>1315</x>
+        <y>373</y>
+        <position>
+          <x>1315</x>
+          <y>373</y>
+        </position>
+        <center>
+          <x>1401</x>
+          <y>457</y>
+        </center>
+        <min>
+          <x>1315</x>
+          <y>373</y>
+        </min>
+        <max>
+          <x>1487</x>
+          <y>541</y>
+        </max>
+        <width>172</width>
+        <height>168</height>
+        <size>
+          <x>172</x>
+          <y>168</y>
+        </size>
+        <xMin>1315</xMin>
+        <yMin>373</yMin>
+        <xMax>1487</xMax>
+        <yMax>541</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Seed</Name>
+          <Value>0</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Frequency</Name>
+          <Value>0.001</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>K</Name>
+          <Value>1</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>A</Name>
+          <Value>0.05</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>F0</Name>
+          <Value>0.0625</Value>
+          <ValueType>DOUBLE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Impluses</Name>
+          <Value>32</Value>
+          <ValueType>INT</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>21</UniqueId>
+      <Name>NameNoise</Name>
+      <Title />
+      <Position>
+        <x>849</x>
+        <y>732</y>
+        <position>
+          <x>849</x>
+          <y>732</y>
+        </position>
+        <center>
+          <x>935</x>
+          <y>771</y>
+        </center>
+        <min>
+          <x>849</x>
+          <y>732</y>
+        </min>
+        <max>
+          <x>1021</x>
+          <y>810</y>
+        </max>
+        <width>172</width>
+        <height>78</height>
+        <size>
+          <x>172</x>
+          <y>78</y>
+        </size>
+        <xMin>849</xMin>
+        <yMin>732</yMin>
+        <xMax>1021</xMax>
+        <yMax>810</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Input</Name>
+          <Value>0</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Name</Name>
+          <Value>Mountains</Value>
+          <ValueType>STRING</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>22</UniqueId>
+      <Name>NameNoise</Name>
+      <Title />
+      <Position>
+        <x>846</x>
+        <y>639</y>
+        <position>
+          <x>846</x>
+          <y>639</y>
+        </position>
+        <center>
+          <x>932</x>
+          <y>678</y>
+        </center>
+        <min>
+          <x>846</x>
+          <y>639</y>
+        </min>
+        <max>
+          <x>1018</x>
+          <y>717</y>
+        </max>
+        <width>172</width>
+        <height>78</height>
+        <size>
+          <x>172</x>
+          <y>78</y>
+        </size>
+        <xMin>846</xMin>
+        <yMin>639</yMin>
+        <xMax>1018</xMax>
+        <yMax>717</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>Input</Name>
+          <Value>0</Value>
+          <ValueType>MODULE</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+        <NoiseValue>
+          <Name>Name</Name>
+          <Value>Desert</Value>
+          <ValueType>STRING</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>23</UniqueId>
+      <Name>Type</Name>
+      <Title />
+      <Position>
+        <x>515</x>
+        <y>812</y>
+        <position>
+          <x>515</x>
+          <y>812</y>
+        </position>
+        <center>
+          <x>601</x>
+          <y>840.5</y>
+        </center>
+        <min>
+          <x>515</x>
+          <y>812</y>
+        </min>
+        <max>
+          <x>687</x>
+          <y>869</y>
+        </max>
+        <width>172</width>
+        <height>57</height>
+        <size>
+          <x>172</x>
+          <y>57</y>
+        </size>
+        <xMin>515</xMin>
+        <yMin>812</yMin>
+        <xMax>687</xMax>
+        <yMax>869</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>VoxelName</Name>
+          <Value>Grass</Value>
+          <ValueType>STRING</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+    <NoiseWindow>
+      <UniqueId>24</UniqueId>
+      <Name>Type</Name>
+      <Title />
+      <Position>
+        <x>531</x>
+        <y>729</y>
+        <position>
+          <x>531</x>
+          <y>729</y>
+        </position>
+        <center>
+          <x>617</x>
+          <y>757.5</y>
+        </center>
+        <min>
+          <x>531</x>
+          <y>729</y>
+        </min>
+        <max>
+          <x>703</x>
+          <y>786</y>
+        </max>
+        <width>172</width>
+        <height>57</height>
+        <size>
+          <x>172</x>
+          <y>57</y>
+        </size>
+        <xMin>531</xMin>
+        <yMin>729</yMin>
+        <xMax>703</xMax>
+        <yMax>786</yMax>
+      </Position>
+      <IsPreview>false</IsPreview>
+      <IsContainer>false</IsContainer>
+      <IsViewable>true</IsViewable>
+      <Values>
+        <NoiseValue>
+          <Name>VoxelName</Name>
+          <Value>Sand</Value>
+          <ValueType>STRING</ValueType>
+          <Names />
+          <Curves />
+          <Doubles />
+        </NoiseValue>
+      </Values>
+    </NoiseWindow>
+  </Windows>
+</HeightNoisesContainer>

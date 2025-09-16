@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: SplashPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: -.4226183, z: 0, w: .906307817}
+  m_LocalPosition: {x: 0, y: .800000012, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cedda408dfeba62438a92770b4005391, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Water Splash
+  Events:
+  - Name: On Enter Water
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: 24ffe9ddc180fb44e8607c2cd28c74d7, type: 2}
+    DisactiveTime: 2
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 0
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: 0
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 0
+    FollowTerriainHeight: 1
+    IsActive: 0
+    OnlyOneObject: 0
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnMoveWater
+    TriggerTypes: 4
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: d9cb3cc853088174990747b32cf2f64f, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: .300000012
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: .300000012
+    UpdateDisableInterval: .5
+    FollowParent: 0
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 2
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnStayWater
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: ddf577ebe3f801549816185ce0698abf, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 1
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

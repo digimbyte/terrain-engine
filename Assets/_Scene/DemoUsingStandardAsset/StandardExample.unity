@@ -1,0 +1,3367 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+SceneSettings:
+  m_ObjectHideFlags: 0
+  m_PVSData: 
+  m_PVSObjectsArray: []
+  m_PVSPortalsArray: []
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 7
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0.4469248, g: 0.49678648, b: 0.5750846, a: 1}
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 7
+  m_GIWorkflowMode: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_TemporalCoherenceThreshold: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 1
+  m_LightmapEditorSettings:
+    serializedVersion: 4
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_TextureWidth: 1024
+    m_TextureHeight: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_DirectLightInLightProbes: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+  m_LightingDataAsset: {fileID: 0}
+  m_RuntimeCPUUsage: 25
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 2
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    accuratePlacement: 0
+    minRegionArea: 2
+    cellSize: 0.16666667
+    manualCellSize: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &295741168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 295741169}
+  - 114: {fileID: 295741170}
+  m_Layer: 0
+  m_Name: 3-AdvancedDetailsProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &295741169
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 295741168}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 1538982292}
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 3
+--- !u!114 &295741170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 295741168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd31cd9c4cd1dd042b0c6e0c1e7fa76a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: 
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 3
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  ViewDistance: 100
+  DrawChunkCount: 3
+  ActiveChunksCount: 0
+  GenerateAllChunks: 0
+  ChunkSize: 16
+  FadeTime: 3
+  FadeName: _Fade
+  Resolution: 1
+  Density: {x: 0, y: 0}
+  ReceiveShadow: 1
+  CastShadow: 0
+  Container: {fileID: 1538982294}
+  MaterialsInfo: []
+  TopDensity: {x: 20, y: 100}
+--- !u!1 &311840218 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 170796, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+  m_PrefabInternal: {fileID: 2142238598}
+--- !u!114 &311840219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 311840218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd70d448b18cfbc46af26466f752332c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  visualizeFocus: 0
+  focalLength: 1
+  focalSize: 0.81
+  aperture: 0.5
+  focalTransform: {fileID: 0}
+  maxBlurSize: 2
+  highResolution: 0
+  blurType: 0
+  blurSampleCount: 2
+  nearBlur: 0
+  foregroundOverlap: 1
+  dofHdrShader: {fileID: 4800000, guid: acd613035ff3e455e8abf23fdc8c8c24, type: 3}
+  dx11BokehShader: {fileID: 4800000, guid: d8e82664aa8686642a424c88ab10164a, type: 3}
+  dx11BokehThreshold: 0.5
+  dx11SpawnHeuristic: 0.0875
+  dx11BokehTexture: {fileID: 2800000, guid: a4cdca73d61814d33ac1587f6c163bca, type: 3}
+  dx11BokehScale: 1.2
+  dx11BokehIntensity: 2.5
+--- !u!114 &311840220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 311840218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4975a6e437fc3b149a8cd508ce5bdd69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  threshold: 0.25
+  intensity: 0.75
+  blurSize: 1
+  blurIterations: 1
+  blurType: 0
+  fastBloomShader: {fileID: 4800000, guid: 68a00c837b82e4c6d92e7da765dc5f1d, type: 3}
+--- !u!114 &311840221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 311840218}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0923359e9e352a4b9b11c7b7161ad67, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Radius: 0.4
+  m_SampleCount: 1
+  m_OcclusionIntensity: 1.5
+  m_Blur: 2
+  m_Downsampling: 2
+  m_OcclusionAttenuation: 1
+  m_MinZ: 0.01
+  m_SSAOShader: {fileID: 4800000, guid: 43ca18288c424f645aaa1e9e07f04c50, type: 3}
+  m_RandomTexture: {fileID: 2800000, guid: a181ca8e3c62f3e4b8f183f6c586b032, type: 3}
+--- !u!114 &311840222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 311840218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fd999d1b2cf94a45a5b0a47ce074bef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  redChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    - time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  greenChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    - time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  blueChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    - time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 10
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  useDepthCorrection: 0
+  zCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  depthRedChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  depthGreenChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  depthBlueChannel:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  saturation: 1.2
+  selectiveCc: 0
+  selectiveFromColor: {r: 1, g: 1, b: 1, a: 1}
+  selectiveToColor: {r: 1, g: 1, b: 1, a: 1}
+  mode: 0
+  updateTextures: 1
+  colorCorrectionCurvesShader: {fileID: 4800000, guid: 62bcade1028c24ca1a39760ed84b9487,
+    type: 3}
+  simpleColorCorrectionCurvesShader: {fileID: 4800000, guid: 438ddd58d82c84d9eb1fdc56111702e1,
+    type: 3}
+  colorCorrectionSelectiveShader: {fileID: 4800000, guid: e515e0f94cefc4c0db54b45cba621544,
+    type: 3}
+--- !u!1 &468134258
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 468134260}
+  - 114: {fileID: 468134259}
+  m_Layer: 0
+  m_Name: 1-FileMgr
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &468134259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 468134258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a913784016212b04082646e50ab8e248, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CaptureFrameRate: 0
+  ToCreateFolders: []
+  OnStart:
+    Objects: []
+    GoToInvertState: []
+    MonoToInvertState:
+    - {fileID: 1542998247}
+    CamToInvertState: []
+    LightToInvertState: []
+    GravityToIntertState: []
+    ColliderToInvertState: []
+  Prefabs: []
+--- !u!4 &468134260
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 468134258}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 1
+--- !u!1 &573263488
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 573263490}
+  - 108: {fileID: 573263489}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &573263489
+Light:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 573263488}
+  m_Enabled: 1
+  serializedVersion: 7
+  m_Type: 1
+  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Intensity: 2
+  m_Range: 10
+  m_SpotAngle: 30
+  m_CookieSize: 10
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_Lightmapping: 4
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+--- !u!4 &573263490
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 573263488}
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!4 &629082432 stripped
+Transform:
+  m_PrefabParentObject: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+  m_PrefabInternal: {fileID: 2142238598}
+--- !u!1 &643333799
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 643333800}
+  - 114: {fileID: 643333801}
+  m_Layer: 0
+  m_Name: 20-DebugGUIProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &643333800
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 643333799}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 6
+--- !u!114 &643333801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 643333799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd76152538f907148876518956731965, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: 
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 20
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  DrawDebugLog: 1
+  DrawDebugBar: 1
+  DrawDebugConsole: 0
+  IsDemo: 1
+  AutoFogDistanceCalculation: 1
+  LastGCTime: 0
+  Record: 0
+  StopWhenTerrainloaded: 0
+  WindowPosition:
+    serializedVersion: 2
+    x: 200
+    y: 100
+    width: 1000
+    height: 800
+  DisableDebugOpen: []
+  MenuId: 0
+  Menus: []
+  ThreadId: 0
+--- !u!1 &654896678
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 654896680}
+  - 114: {fileID: 654896679}
+  - 114: {fileID: 654896681}
+  m_Layer: 0
+  m_Name: GUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &654896679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 654896678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a5f7b57bf31a5a4a968c3178f9e9044, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  FMgr: {fileID: 468134259}
+  Manager: {fileID: 1542998247}
+  Grass:
+  - {fileID: 1047784894}
+  ModifyGrassRange: 1
+  Details:
+  - {fileID: 295741170}
+  ModifyDetailsRange: 1
+  Trees:
+  - {fileID: 1773071967}
+  Fluids: {fileID: 0}
+  Camera: {fileID: 0}
+  IsForUsers: 0
+  TCamera: {fileID: 0}
+  IP: 0.0.0.0
+  Port: 8000
+  UseTerrainLimits: 0
+  MinLimits: {x: 0, y: 0, z: 0}
+  MaxLimits: {x: 0, y: 0, z: 0}
+  Systems: []
+  MenuId: 0
+--- !u!4 &654896680
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 654896678}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 984.2401, y: 116.95582, z: -192.63948}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 6
+--- !u!114 &654896681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 654896678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71742c64a37bfcc47b56fbac5ad52252, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  HeightMap: {fileID: 2115592681}
+  RectSize: {x: 100, y: 100}
+  RectScale: 2
+  ToFollow: {fileID: 629082432}
+  PreviewScale: 1
+  Colors:
+  - BiomeName: Mountains
+    Color: {r: 0.11724138, g: 1, b: 0, a: 0}
+  - BiomeName: River
+    Color: {r: 0, g: 0.83448267, b: 1, a: 0}
+  PreviewTexture: {fileID: 0}
+  DistanceBeforeUpdate: 0
+  ErrorMessage: 
+  MinScale: 0.1
+  MaxScale: 1000
+--- !u!1 &657101112
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 657101114}
+  - 114: {fileID: 657101113}
+  m_Layer: 0
+  m_Name: 2-ActionProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &657101113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 657101112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dcceccdf86619644af20fa1847b9e01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnStart:
+    Objects: []
+    GoToInvertState: []
+    MonoToInvertState: []
+    CamToInvertState: []
+    LightToInvertState: []
+    GravityToIntertState: []
+    ColliderToInvertState: []
+  MaxThreadCount: 0
+  TargetFPS: 60
+  OffsetFPS: 0
+  MaxActionTime: 0
+  ThreadSleepMSTime: 20
+  MaxThreadedActionTime: 50
+  EnablePooling: 1
+  EnableStats: 0
+  IsRunning: 1
+  RenderTime: 0
+  UpdateTime: 0
+--- !u!4 &657101114
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 657101112}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 2
+--- !u!1 &950806674
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 950806675}
+  - 114: {fileID: 950806677}
+  - 114: {fileID: 950806676}
+  m_Layer: 0
+  m_Name: Objects Container
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &950806675
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 950806674}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 1047784893}
+  m_RootOrder: 0
+--- !u!114 &950806676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 950806674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d50dd5d301fac4aa53f09b80bab64a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objects:
+    NoisesObjects:
+    - NoiseName: Mountains
+      Objects:
+      - Name: GrassFrond02AlbedoAlpha
+        RequiredNoise: 
+        VoxelName: 
+        GroundType: 0
+        VoxelType: 0
+        MinHeight: 0
+        MaxHeight: 9999
+        AddHeightNoise: 0
+        MinDepth: 0
+        MaxDepth: 9999
+        AddDepthNoise: 0
+        Chance: 100
+        MaxChance: 100
+        NoisePreset: 
+        MinNoise: 0
+        MaxNoise: 0
+        AutomaticNoiseCreation: 0
+        HasPositions: 0
+        Positions: []
+      - Name: GrassFrond01AlbedoAlpha
+        RequiredNoise: 
+        VoxelName: 
+        GroundType: 0
+        VoxelType: 0
+        MinHeight: 0
+        MaxHeight: 9999
+        AddHeightNoise: 0
+        MinDepth: 0
+        MaxDepth: 9999
+        AddDepthNoise: 0
+        Chance: 100
+        MaxChance: 100
+        NoisePreset: 
+        MinNoise: 0
+        MaxNoise: 0
+        AutomaticNoiseCreation: 0
+        HasPositions: 0
+        Positions: []
+      - Name: grass1
+        RequiredNoise: 
+        VoxelName: 
+        GroundType: 0
+        VoxelType: 0
+        MinHeight: 0
+        MaxHeight: 9999
+        AddHeightNoise: 0
+        MinDepth: 0
+        MaxDepth: 9999
+        AddDepthNoise: 0
+        Chance: 100
+        MaxChance: 100
+        NoisePreset: 
+        MinNoise: 0
+        MaxNoise: 0
+        AutomaticNoiseCreation: 0
+        HasPositions: 0
+        Positions: []
+      - Name: grass2
+        RequiredNoise: 
+        VoxelName: 
+        GroundType: 0
+        VoxelType: 0
+        MinHeight: 0
+        MaxHeight: 9999
+        AddHeightNoise: 0
+        MinDepth: 0
+        MaxDepth: 9999
+        AddDepthNoise: 0
+        Chance: 100
+        MaxChance: 100
+        NoisePreset: 
+        MinNoise: 0
+        MaxNoise: 0
+        AutomaticNoiseCreation: 0
+        HasPositions: 0
+        Positions: []
+      Density: {x: 100, y: 100}
+  Container:
+    Noises: []
+    NoisesPreset: []
+--- !u!114 &950806677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 950806674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c35ec8667590ab549b49fc37a8837837, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass:
+  - HeightSide: 0
+    Chance: 1
+    AlignToTerrain: 1
+    AlignmentClamp: 0.3
+    SlopeLimits: {x: 0, y: 0}
+    NoiseNameScale: 
+    Texture: {fileID: 2800000, guid: 2f6138dcd85d7c44289548589a632cd9, type: 3}
+    PlaneMin: 4
+    PlaneMax: 8
+    Scale: 1
+    GrassType: 0
+    RandomScale:
+      Enabled: 0
+      UseXOnly: 1
+      Offset: {x: 0, y: 0, z: 0}
+      Min: {x: 1, y: 1, z: 0}
+      Max: {x: 1.5, y: 1.5, z: 0}
+      Range: {x: 0, y: 0, z: 0}
+    AlignToGround: 0
+    CustomMesh: {fileID: 0}
+    Bounds:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+    Indices: 
+    GenerateColors: 0
+    NoiseColorA: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorB: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorC: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorScale: 0.001
+  - HeightSide: 0
+    Chance: 1
+    AlignToTerrain: 1
+    AlignmentClamp: 0.3
+    SlopeLimits: {x: 0, y: 0}
+    NoiseNameScale: 
+    Texture: {fileID: 2800000, guid: a45661afb0f425b41a3f2be7ac92a4f3, type: 3}
+    PlaneMin: 4
+    PlaneMax: 8
+    Scale: 1
+    GrassType: 0
+    RandomScale:
+      Enabled: 0
+      UseXOnly: 1
+      Offset: {x: 0, y: 0, z: 0}
+      Min: {x: 1, y: 1, z: 0}
+      Max: {x: 1.2, y: 1.2, z: 0}
+      Range: {x: 0, y: 0, z: 0}
+    AlignToGround: 0
+    CustomMesh: {fileID: 0}
+    Bounds:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+    Indices: 
+    GenerateColors: 0
+    NoiseColorA: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorB: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorC: {r: 1, g: 1, b: 1, a: 1}
+    NoiseColorScale: 0.001
+  GrassNoises: {fileID: 950806676}
+--- !u!1 &963140686
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 963140688}
+  - 114: {fileID: 963140687}
+  m_Layer: 0
+  m_Name: 3-Palette
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &963140687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 963140686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ec81b7bd49e8104e858b2aa0c13f600, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: 
+  VoxelBlocks:
+  - Name: None
+    VoxelType: 0
+    Material: {fileID: 0}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 0
+    Color: 0
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+  - Name: Grass
+    VoxelType: 0
+    Material: {fileID: 2100000, guid: 29b6f43163e91f1489fa679230f8395c, type: 2}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 1
+    Color: 0
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+  - Name: Rocky
+    VoxelType: 0
+    Material: {fileID: 2100000, guid: 29b6f43163e91f1489fa679230f8395c, type: 2}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 1
+    Color: 1
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+  - Name: Mud
+    VoxelType: 0
+    Material: {fileID: 2100000, guid: 29b6f43163e91f1489fa679230f8395c, type: 2}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 1
+    Color: 2
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+  - Name: Sand
+    VoxelType: 0
+    Material: {fileID: 2100000, guid: 29b6f43163e91f1489fa679230f8395c, type: 2}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 1
+    Color: 3
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+  - Name: Water
+    VoxelType: 2
+    Material: {fileID: 2100000, guid: a5f2339f242f6cc41a982ec55ea3c201, type: 2}
+    LocalShader: {fileID: 0}
+    ColorGenerator: {fileID: 0}
+    UseSplatMap: 0
+    Color: 3
+    SplatColor: {r: 0, g: 0, b: 0, a: 0}
+    MainVoxelId: 0
+    SplatVoxels: 
+--- !u!4 &963140688
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 963140686}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+--- !u!1 &1047784892
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1047784893}
+  - 114: {fileID: 1047784894}
+  m_Layer: 0
+  m_Name: 4-AdvancedGrassProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1047784893
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1047784892}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 950806675}
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 4
+--- !u!114 &1047784894
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1047784892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86cb8ccdac722494cb082e7e36aa1f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: Grass
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 4
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  ViewDistance: 150
+  DrawChunkCount: 3
+  ActiveChunksCount: 0
+  GenerateAllChunks: 0
+  ChunkSize: 32
+  FadeTime: 3
+  FadeName: _Fade
+  Resolution: 1
+  GroundType: 1
+  Density: {x: 100, y: 100}
+  Scale: 1
+  UvOffsets: {x: 0, y: 0}
+  CastShadow: 0
+  GlobalMaterial: {fileID: 2100000, guid: b68f0f0a8a79c234da4c85d699541eb8, type: 2}
+  Container: {fileID: 950806677}
+  GlobalTexture: {fileID: 0}
+  Uvs: []
+  AnisoLevel: 0
+  Filter: 2
+  IsInited: 0
+  GeneratedMaterials: []
+  GeneratedProperty: 
+--- !u!1 &1073657321
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1073657322}
+  - 114: {fileID: 1073657323}
+  m_Layer: 0
+  m_Name: 9-ColliderProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1073657322
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1073657321}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 5
+--- !u!114 &1073657323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1073657321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6a187b424f0ea4419afc1fe756bc3fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: 
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 9
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  GenerateAllColliders: 0
+  DrawChunkDistance: 1
+  RemoveChunkDistance: 2
+  ColliderUpdateInterval: 0.2
+  CollidersToUpdateCount: 0
+  CollidersToCheckCount: 0
+  CollidersGeneratedCount: 0
+--- !u!1 &1209136366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1209136367}
+  - 114: {fileID: 1209136369}
+  - 114: {fileID: 1209136368}
+  m_Layer: 0
+  m_Name: Objects Container
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1209136367
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1209136366}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 1773071966}
+  m_RootOrder: 0
+--- !u!114 &1209136368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1209136366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d50dd5d301fac4aa53f09b80bab64a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objects:
+    NoisesObjects:
+    - NoiseName: Mountains
+      Objects:
+      - Name: Broadleaf_Desktop
+        RequiredNoise: 
+        VoxelName: 
+        GroundType: 0
+        VoxelType: 0
+        MinHeight: 0
+        MaxHeight: 9999
+        AddHeightNoise: 0
+        MinDepth: 0
+        MaxDepth: 9999
+        AddDepthNoise: 0
+        Chance: 100
+        MaxChance: 100
+        NoisePreset: 
+        MinNoise: 0
+        MaxNoise: 0
+        AutomaticNoiseCreation: 0
+        HasPositions: 0
+        Positions: []
+      Density: {x: 20, y: 1000}
+  Container:
+    Noises: []
+    NoisesPreset: []
+--- !u!114 &1209136369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1209136366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7554447e6d94b5e41a1259515ef63478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objects:
+  - HeightSide: 0
+    Chance: 1
+    AlignToTerrain: 1
+    AlignmentClamp: 0.3
+    SlopeLimits: {x: 0, y: 0}
+    NoiseNameScale: 
+    Object: {fileID: 100000, guid: c91c1eb85782d5748ace27eb4d7415bb, type: 3}
+    LodObject: {fileID: 0}
+    RandomOrientation:
+      Enabled: 0
+      UseXOnly: 0
+      Offset: {x: 0, y: 0, z: 0}
+      Min: {x: 0, y: 0, z: 0}
+      Max: {x: 360, y: 0, z: 0}
+      Range: {x: 0, y: 0, z: 0}
+    RandomScale:
+      Enabled: 1
+      UseXOnly: 0
+      Offset: {x: 0, y: 0, z: 0}
+      Min: {x: 1, y: 1, z: 0}
+      Max: {x: 5, y: 0, z: 0}
+      Range: {x: 0, y: 0, z: 0}
+    AutoAlignToGround: 1
+    YOffset: 0
+    AutoGenerateCollider: 0
+    UsePooling: 1
+    UseFading: 1
+    UseLod: 0
+    LODMaterial: {fileID: 0}
+    LodDistance: 100
+    MaxDrawDistance: 0
+    Lods: []
+    Container: {fileID: 0}
+  ObjectsNoises: {fileID: 1209136368}
+--- !u!1 &1341846694
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1341846696}
+  - 20: {fileID: 1341846695}
+  m_Layer: 0
+  m_Name: Water4AdvancedReflectionSceneCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!20 &1341846695
+Camera:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1341846694}
+  m_Enabled: 0
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 1, g: 1, b: 1, a: 1}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967279
+  m_RenderingPath: 1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+  m_StereoMirrorMode: 0
+--- !u!4 &1341846696
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1341846694}
+  m_LocalRotation: {x: 0.20060995, y: 0.6824797, z: 0.20351923, w: -0.67272365}
+  m_LocalPosition: {x: 114.10461, y: -107.17755, z: 63.814075}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 8
+--- !u!1 &1538982291
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1538982292}
+  - 114: {fileID: 1538982294}
+  - 114: {fileID: 1538982293}
+  m_Layer: 0
+  m_Name: Objects Container
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1538982292
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1538982291}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 295741169}
+  m_RootOrder: 0
+--- !u!114 &1538982293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1538982291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d50dd5d301fac4aa53f09b80bab64a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objects:
+    NoisesObjects: []
+  Container:
+    Noises: []
+    NoisesPreset: []
+--- !u!114 &1538982294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1538982291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ee42a53a75b35349a7ec6e0a7c451e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Details: []
+  DetailsNoises: {fileID: 1538982293}
+--- !u!1 &1542162395
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1542162400}
+  - 114: {fileID: 1542162399}
+  - 33: {fileID: 1542162398}
+  - 23: {fileID: 1542162397}
+  - 64: {fileID: 1542162396}
+  m_Layer: 11
+  m_Name: -ChunkPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!64 &1542162396
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542162395}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Convex: 0
+  m_Mesh: {fileID: 0}
+--- !u!23 &1542162397
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542162395}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 0}
+  m_SubsetIndices: 
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_SelectedWireframeHidden: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+--- !u!33 &1542162398
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542162395}
+  m_Mesh: {fileID: 0}
+--- !u!114 &1542162399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542162395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ff950d19740d814f9ec7ec393bb468d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ChunkId: 0
+  CCollider: {fileID: 1542162396}
+  CRenderer: {fileID: 1542162397}
+  CFilter: {fileID: 1542162398}
+--- !u!4 &1542162400
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542162395}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 0
+--- !u!1 &1542998245
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1542998248}
+  - 114: {fileID: 1542998247}
+  - 114: {fileID: 1542998246}
+  m_Layer: 0
+  m_Name: 4-TerrainManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1542998246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542998245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e129866f45f327945961bd4894e65097, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CTransform: {fileID: 629082432}
+  FixedPositions: {x: 0, y: 1, z: 0}
+  Enabled: 1
+  DisableGenerationKey: 112
+  DistanceFromGround: 0
+  BlockPositionY: 0
+--- !u!114 &1542998247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542998245}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09fed18e3d5caf145b5e8a7442999bf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Informations:
+    Name: New Terrain
+    FolderName: New Folder
+    DataType: 3
+    CompressionMode: 9
+    LoadEnabled: 0
+    SaveEnabled: 0
+    Seed: 0
+    Scale: 1
+    WorldGroundLevel: 0
+    LocalGroundLevel: 0
+    MinRange: {x: -1, y: 0, z: -1}
+    MaxRange: {x: 1, y: 0, z: 1}
+    MinLimit: {x: 0, y: 0, z: 0}
+    MaxLimit: {x: 0, y: 0, z: 0}
+    VoxelPerChunkXYZ: 32
+    ChunkPerBlockXYZ: 32
+    ForceHierarchyUpdate: 0
+    VoxelPerChunk: 32
+    ChunkPerBlock: 32
+    TotalVoxelsPerChunk: 32768
+  ModificationInterface: {fileID: 0}
+  ChunkPrefab: {fileID: 1542162395}
+  Palette: {fileID: 963140687}
+  State: 0
+  LoadingProgress: 100
+  LoadingTime: 0
+  DrawLogs: 0
+  CameraHandler: {fileID: 0}
+  OptimizeBlockBorders: 1
+  CombineBlockChunks: 0
+  RegenerateCornersChunks: 1
+  SaveAllTerrains: 0
+  OptimizeEncloseVoxels: 1
+  OptimizeMesh: 1
+  GenerateUVs: 0
+  GenerateTangents: 0
+  SmoothVoxelsTransition: 1
+  GenerateColors: 0
+  PolyColor: 0
+  TransvoxelInfo:
+    voxelLength: 0
+    voxelLenghtNormal: 0
+    vlenghtlod: 0
+    voxelCount: 0
+    vcountlod: 0
+    voxelCountLodAll: 0
+    voxelLengthSurface: 0
+    voxelCountSurface: 0
+    MinimumLodLevel: 0
+    MaxLodLevel: 0
+    NodeLevels:
+      MaxLODLevel: 999
+      MinLODLevel: 0
+      LODPowers: 0100000001000000010000000100000000000000
+--- !u!4 &1542998248
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1542998245}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 1542162400}
+  - {fileID: 2115592680}
+  - {fileID: 1773071966}
+  - {fileID: 295741169}
+  - {fileID: 1047784893}
+  - {fileID: 1073657322}
+  - {fileID: 643333800}
+  m_Father: {fileID: 0}
+  m_RootOrder: 4
+--- !u!1001 &1745227971
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400006, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_RootOrder
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 11400008, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: waterQuality
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 11400000, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 11400004, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 11400008, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+      propertyPath: edgeBlend
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 100100000, guid: b544816461f324e56a39767fdeb5b114, type: 2}
+  m_IsPrefabParent: 0
+--- !u!1 &1773071965
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1773071966}
+  - 114: {fileID: 1773071967}
+  m_Layer: 0
+  m_Name: 2-AdvancedTreesProcessor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1773071966
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1773071965}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 1209136367}
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 2
+--- !u!114 &1773071967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1773071965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fc6c4de9c3d4424fb4c935f042d45d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: Trees
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 2
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  Density: {x: 5, y: 2000}
+  Container: {fileID: 1209136369}
+  LODFileFolder: LOD\
+  CombineLODPlane: 1
+  CombineLODShader: {fileID: 4800000, guid: c5c52ffefff0e4543b280749c4657456, type: 3}
+  MaterialContainers: []
+--- !u!1 &1788534114
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 1788534115}
+  - 114: {fileID: 1788534116}
+  m_Layer: 0
+  m_Name: 0-Biomes Noises
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1788534115
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1788534114}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 2115592680}
+  m_RootOrder: 0
+--- !u!114 &1788534116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1788534114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a9160ffba1134d459de2ca955e1ab6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Noises:
+    Windows:
+    - UniqueId: 11
+      Name: HeightMapOutput
+      Position:
+        serializedVersion: 2
+        x: 60
+        y: 300
+        width: 136
+        height: 60
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Input
+        Value: 45
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 12
+      Name: RidgedMultifractal
+      Position:
+        serializedVersion: 2
+        x: 1720
+        y: 260
+        width: 178
+        height: 172
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Frequency
+        Value: 0.0003
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: NoiseQuality
+        Value: 1
+        ValueType: 7
+        EnumValues:
+        - Low
+        - Standard
+        - High
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Seed
+        Value: 0
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Lacunarity
+        Value: 2.7
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: OctaveCount
+        Value: 6
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 16
+      Name: NoiseSelecter
+      Position:
+        serializedVersion: 2
+        x: 600
+        y: 160
+        width: 242
+        height: 160.00002
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 47
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Noises
+        Value: 
+        ValueType: 5
+        EnumValues: []
+        Names:
+        - Name: Biomes
+          _NameHashCode: 0
+          MinNoise: -1
+          MaxNoise: 0
+          Alpha: 0.8
+          ModuleId: 19
+        - Name: Rivers
+          _NameHashCode: 0
+          MinNoise: -0.15
+          MaxNoise: 0.15
+          Alpha: 0.2
+          ModuleId: 25
+        - Name: Biomes
+          _NameHashCode: 0
+          MinNoise: 0
+          MaxNoise: 1
+          Alpha: 0.8
+          ModuleId: 19
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 17
+      Name: Perlin
+      Position:
+        serializedVersion: 2
+        x: 1120
+        y: 80
+        width: 178
+        height: 190
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Frequency
+        Value: 0.0001
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Persistence
+        Value: 0.5
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: NoiseQuality
+        Value: 1
+        ValueType: 7
+        EnumValues:
+        - Low
+        - Standard
+        - High
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Seed
+        Value: 2
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Lacunarity
+        Value: 2.7
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: OctaveCount
+        Value: 5
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 19
+      Name: Cache
+      Position:
+        serializedVersion: 2
+        x: 1320
+        y: 300
+        width: 120
+        height: 60
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 20
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 20
+      Name: BiasScale
+      Position:
+        serializedVersion: 2
+        x: 1500
+        y: 280
+        width: 178
+        height: 96
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Scale
+        Value: 500
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Bias
+        Value: 1.01
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: SourceModule
+        Value: 12
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 22
+      Name: FastTurbulence
+      Position:
+        serializedVersion: 2
+        x: 380
+        y: 240
+        width: 178
+        height: 132
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 16
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Power
+        Value: 20
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Frequency
+        Value: 0.01
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Roughness
+        Value: 5
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Seed
+        Value: 0
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 23
+      Name: NameNoise
+      Position:
+        serializedVersion: 2
+        x: 880
+        y: 480
+        width: 178
+        height: 78
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Input
+        Value: 0
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Name
+        Value: River
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 25
+      Name: Scale
+      Position:
+        serializedVersion: 2
+        x: 1080
+        y: 300
+        width: 178
+        height: 78
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 19
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Scale
+        Value: 0.1
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 39
+      Name: VoxelTypeOutput
+      Position:
+        serializedVersion: 2
+        x: 60
+        y: 640
+        width: 120
+        height: 40
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Input
+        Value: 49
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 40
+      Name: Type
+      Position:
+        serializedVersion: 2
+        x: 800
+        y: 1180
+        width: 178
+        height: 57
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: VoxelName
+        Value: Grass
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 45
+      Name: Add
+      Position:
+        serializedVersion: 2
+        x: 220
+        y: 320
+        width: 120
+        height: 60
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule1
+        Value: 22
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: SourceModule2
+        Value: 46
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 46
+      Name: NoiseSelecter
+      Position:
+        serializedVersion: 2
+        x: 600
+        y: 320
+        width: 203
+        height: 160
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 47
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Noises
+        Value: 
+        ValueType: 5
+        EnumValues: []
+        Names:
+        - Name: Biomes
+          _NameHashCode: 0
+          MinNoise: -1
+          MaxNoise: 0
+          Alpha: 0.8
+          ModuleId: 48
+        - Name: Rivers
+          _NameHashCode: 0
+          MinNoise: -0.15
+          MaxNoise: 0.15
+          Alpha: 0.2
+          ModuleId: 23
+        - Name: Biomes
+          _NameHashCode: 0
+          MinNoise: 0
+          MaxNoise: 1
+          Alpha: 0.8
+          ModuleId: 48
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 47
+      Name: Cache
+      Position:
+        serializedVersion: 2
+        x: 880
+        y: 320
+        width: 120
+        height: 60
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 17
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 48
+      Name: NameNoise
+      Position:
+        serializedVersion: 2
+        x: 880
+        y: 460
+        width: 178
+        height: 78
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Input
+        Value: 0
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Name
+        Value: Mountains
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 49
+      Name: Altitude
+      Position:
+        serializedVersion: 2
+        x: 200
+        y: 720
+        width: 178
+        height: 93
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Perturbation
+        Value: 50
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: TrueOuput
+        Value: 57
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: FalseOutput
+        Value: 52
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: NoiseScale
+        Value: 12
+        ValueType: 1
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Min
+        Value: -999
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Max
+        Value: 110
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 50
+      Name: FastNoise
+      Position:
+        serializedVersion: 2
+        x: 480
+        y: 600
+        width: 178
+        height: 190
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Frequency
+        Value: 0.01
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Persistence
+        Value: 0.5
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: NoiseQuality
+        Value: 0
+        ValueType: 7
+        EnumValues:
+        - Low
+        - Standard
+        - High
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Lacunarity
+        Value: 2
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Seed
+        Value: 0
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: OctaveCount
+        Value: 1
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 51
+      Name: Type
+      Position:
+        serializedVersion: 2
+        x: 740
+        y: 860
+        width: 178
+        height: 57
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: VoxelName
+        Value: Sand
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 52
+      Name: Biome
+      Position:
+        serializedVersion: 2
+        x: 360
+        y: 960
+        width: 120
+        height: 82
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: TrueOuput
+        Value: 53
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: FalseOutput
+        Value: 57
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: BiomeName
+        Value: Mountains
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 53
+      Name: Noise
+      Position:
+        serializedVersion: 2
+        x: 520
+        y: 1080
+        width: 178
+        height: 75
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Noise
+        Value: 54
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: TrueOuput
+        Value: 40
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: FalseOutput
+        Value: 55
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Min
+        Value: -0.5
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Max
+        Value: 2
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 54
+      Name: FastNoise
+      Position:
+        serializedVersion: 2
+        x: 1060
+        y: 880
+        width: 178
+        height: 190
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Frequency
+        Value: 0.01
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Persistence
+        Value: 0.5
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: NoiseQuality
+        Value: 0
+        ValueType: 7
+        EnumValues:
+        - Low
+        - Standard
+        - High
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Lacunarity
+        Value: 2
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Seed
+        Value: 1
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: OctaveCount
+        Value: 2
+        ValueType: 2
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 55
+      Name: Type
+      Position:
+        serializedVersion: 2
+        x: 780
+        y: 1220
+        width: 178
+        height: 57
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: VoxelName
+        Value: Mud
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 56
+      Name: Cache
+      Position:
+        serializedVersion: 2
+        x: 720
+        y: 760
+        width: 120
+        height: 60
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: SourceModule
+        Value: 54
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 57
+      Name: Noise
+      Position:
+        serializedVersion: 2
+        x: 500
+        y: 860
+        width: 178
+        height: 75
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: Noise
+        Value: 56
+        ValueType: 0
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: TrueOuput
+        Value: 51
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: FalseOutput
+        Value: 58
+        ValueType: 8
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Min
+        Value: -0.3
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      - Name: Max
+        Value: 1
+        ValueType: 11
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - UniqueId: 58
+      Name: Type
+      Position:
+        serializedVersion: 2
+        x: 740
+        y: 920
+        width: 178
+        height: 57
+      IsPreview: 0
+      IsContainer: 0
+      IsViewable: 1
+      Values:
+      - Name: VoxelName
+        Value: Rocky
+        ValueType: 4
+        EnumValues: []
+        Names: []
+        Curves: []
+        Doubles: []
+        AnimCurves:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  Container:
+    Noises:
+    - Name: Ground
+      SeedOffset: 0
+      NoiseType: 5
+      Octaves: 1
+      Frequency: 0.003
+      YFrequency: 1
+      Persistence: 0.5
+      Lacunarity: 2
+      CraterSize: 0.1
+      CraterHeight: 0.1
+      PreCalculations:
+      - Name: 11
+        LowerBound: 0
+        UpperBound: 0
+        Exponent: 0
+        Scale: 4
+        Bias: 1
+        Roughtness: 0
+        ScaleInput: {x: 0, y: 0, z: 0}
+        OptionalNoise1: 
+        OptionalNoise2: 
+        NameNoises: []
+        ControlPoints: []
+    - Name: Valleys
+      SeedOffset: 0
+      NoiseType: 5
+      Octaves: 4
+      Frequency: 0.003
+      YFrequency: 1
+      Persistence: 0.5
+      Lacunarity: 2
+      CraterSize: 0.1
+      CraterHeight: 0.1
+      PreCalculations:
+      - Name: 11
+        LowerBound: 0
+        UpperBound: 0
+        Exponent: 0
+        Scale: 10
+        Bias: 0.5
+        Roughtness: 0
+        ScaleInput: {x: 0, y: 0, z: 0}
+        OptionalNoise1: 
+        OptionalNoise2: 
+        NameNoises: []
+        ControlPoints: []
+    - Name: Mountains
+      SeedOffset: 0
+      NoiseType: 6
+      Octaves: 4
+      Frequency: 0.0005
+      YFrequency: 1
+      Persistence: 0.5
+      Lacunarity: 2
+      CraterSize: 0.1
+      CraterHeight: 0.1
+      PreCalculations:
+      - Name: 11
+        LowerBound: 0
+        UpperBound: 0
+        Exponent: 0
+        Scale: 64
+        Bias: 1
+        Roughtness: 0
+        ScaleInput: {x: 0, y: 0, z: 0}
+        OptionalNoise1: 
+        OptionalNoise2: 
+        NameNoises: []
+        ControlPoints: []
+    NoisesPreset:
+    - Name: Ground
+      Computation: 0
+      NoiseName: Ground
+      PresetA: 
+      PresetB: 
+      PresetC: 
+      EdgeFalloff: 0
+      Bounds: {x: 0, y: 0}
+      NameNoises: []
+      ControlPoints: []
+      InvertTerrace: 0
+      NoiseScript_Container: {fileID: 0}
+      ExternalIndex: -1
+      MainNoise_Container: Main
+    - Name: Valleys
+      Computation: 0
+      NoiseName: Valleys
+      PresetA: 
+      PresetB: 
+      PresetC: 
+      EdgeFalloff: 0
+      Bounds: {x: 0, y: 0}
+      NameNoises: []
+      ControlPoints: []
+      InvertTerrace: 0
+      NoiseScript_Container: {fileID: 0}
+      ExternalIndex: -1
+      MainNoise_Container: Main
+    - Name: Mountains
+      Computation: 0
+      NoiseName: Mountains
+      PresetA: 
+      PresetB: 
+      PresetC: 
+      EdgeFalloff: 0
+      Bounds: {x: 0, y: 0}
+      NameNoises: []
+      ControlPoints: []
+      InvertTerrace: 0
+      NoiseScript_Container: {fileID: 0}
+      ExternalIndex: -1
+      MainNoise_Container: Main
+    - Name: ValleysMountains
+      Computation: 1
+      NoiseName: 
+      PresetA: Valleys
+      PresetB: Mountains
+      PresetC: 
+      EdgeFalloff: 0
+      Bounds: {x: 0, y: 0}
+      NameNoises: []
+      ControlPoints: []
+      InvertTerrace: 0
+      NoiseScript_Container: {fileID: 0}
+      ExternalIndex: -1
+      MainNoise_Container: Main
+    - Name: Main
+      Computation: 1
+      NoiseName: 
+      PresetA: Ground
+      PresetB: ValleysMountains
+      PresetC: 
+      EdgeFalloff: 0
+      Bounds: {x: 0, y: 0}
+      NameNoises: []
+      ControlPoints: []
+      InvertTerrace: 0
+      NoiseScript_Container: {fileID: 0}
+      ExternalIndex: -1
+      MainNoise_Container: Main
+  NoiseTypes:
+    NoisesObjects: []
+  ExternalContainers: []
+--- !u!1 &2115592679
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 2115592680}
+  - 114: {fileID: 2115592681}
+  - 114: {fileID: 2115592682}
+  m_Layer: 0
+  m_Name: 0-HeightMap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2115592680
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2115592679}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 1788534115}
+  m_Father: {fileID: 1542998248}
+  m_RootOrder: 1
+--- !u!114 &2115592681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2115592679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4767eaa1e0061147b9b986d9f3c7e1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: 
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 0
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  Resolution: 4
+  WorldOffset: {x: 0, y: 0, z: 0}
+  DesiredPosition: {fileID: 0}
+  DesiredBiomeName: 
+  Container: {fileID: 1788534116}
+  Gen:
+    UID: 0
+    World:
+      Information:
+        Name: New Terrain
+        FolderName: New Folder
+        DataType: 3
+        CompressionMode: 9
+        LoadEnabled: 0
+        SaveEnabled: 0
+        Seed: 0
+        Scale: 1
+        WorldGroundLevel: 0
+        LocalGroundLevel: 0
+        MinRange: {x: -1, y: 0, z: -1}
+        MaxRange: {x: 1, y: 0, z: 1}
+        MinLimit: {x: 0, y: 0, z: 0}
+        MaxLimit: {x: 0, y: 0, z: 0}
+        VoxelPerChunkXYZ: 8
+        ChunkPerBlockXYZ: 8
+        ForceHierarchyUpdate: 0
+        VoxelPerChunk: 16
+        ChunkPerBlock: 16
+        TotalVoxelsPerChunk: 0
+      Palette: []
+      GeneratorsFiles: []
+    Information:
+      Name: New Terrain
+      FolderName: New Folder
+      DataType: 3
+      CompressionMode: 9
+      LoadEnabled: 0
+      SaveEnabled: 0
+      Seed: 0
+      Scale: 1
+      WorldGroundLevel: 0
+      LocalGroundLevel: 0
+      MinRange: {x: -1, y: 0, z: -1}
+      MaxRange: {x: 1, y: 0, z: 1}
+      MinLimit: {x: 0, y: 0, z: 0}
+      MaxLimit: {x: 0, y: 0, z: 0}
+      VoxelPerChunkXYZ: 8
+      ChunkPerBlockXYZ: 8
+      ForceHierarchyUpdate: 0
+      VoxelPerChunk: 16
+      ChunkPerBlock: 16
+      TotalVoxelsPerChunk: 0
+    Palette: []
+    Name: 
+    DataName: 
+    Priority: 0
+    Resolution: 1
+    WorldOffset:
+      x: 0
+      y: 0
+      z: 0
+    DesiredPosition:
+      x: 0
+      y: 0
+      z: 0
+    DesiredBiomeName: 
+    HeightNoises:
+      Windows: []
+    Container:
+      Noises: []
+      NoisesPreset: []
+    NoiseTypes:
+      NoisesObjects: []
+    ExternalContainers: []
+    OffsetX: 0
+--- !u!114 &2115592682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 2115592679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 874a3154a49e87a4aa2f7729ceaef595, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DataName: 
+  InternalDataName: 
+  UniqueId: 255
+  Priority: 1
+  EnableUnityUpdateFunction: 0
+  EnableThreadUpdateFunction: 0
+  InterlacedUpdate: 0
+  EnableGenerationFunction: 1
+  NextThreadId: 0
+  GenerateOcean: 1
+  OceanLevel: 100
+  BiomeName: River
+  FluidName: Water
+  Boxes: []
+  ScriptHashCode: 0
+  DefaultMeshObject: {fileID: 0}
+  UVScale: 1
+--- !u!1001 &2142238598
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: -656.66785
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: 598.0965
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 419.40027
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: -0.96005005
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 0.27982855
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_RootOrder
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 429846, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114000010994206642, guid: d75ce188ae68f3d419cacc6358b371aa,
+        type: 2}
+      propertyPath: DirLightTransform
+      value: 
+      objectReference: {fileID: 573263490}
+    - target: {fileID: 11481266, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+      propertyPath: MustCheck
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 114000014044439840, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 11460790, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 11425212, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 11420500, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 11477414, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 11451838, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 114000010458958604, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 114000012452448154, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 114000011418980012, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+    - {fileID: 114000013511323784, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+  m_ParentPrefab: {fileID: 100100000, guid: d75ce188ae68f3d419cacc6358b371aa, type: 2}
+  m_IsPrefabParent: 0

@@ -1,0 +1,394 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Dirt
+  m_Shader: {fileID: 4800000, guid: 724af12c817ddec418a362df0f370a4c, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 5
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+    - first:
+        name: _BumpA
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpB
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpG
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: f8795ce26f0d9224c9238d26d222e451, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpR
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpRN
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _BumpV
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _CeilingTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorA
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorB
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorG
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorR
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorRN
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _FloorTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _HeightMap
+      second:
+        m_Texture: {fileID: 2800000, guid: aa217049004ce73419272d7634c1de18, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _MainTex
+      second:
+        m_Texture: {fileID: 2800000, guid: 895f84be92f30e144bf0b21a6d59486c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _NormalMap
+      second:
+        m_Texture: {fileID: 2800000, guid: d20fdfb61de21a34f906e5700e0882dd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _ParallaxMap
+      second:
+        m_Texture: {fileID: 2800000, guid: b55c154c93351224a9b66a7d9c88f3a1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _TextureV
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _Wall
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _WallBump
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _WallBumpN
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _WallN
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _WallTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: 328de0457dfcdc144ad420432e16ff61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _XBumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 16142f458435bfb4da18ba26e2cb173e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _XTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: e07f5eb34fc7a014f95f965b04e6de92, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _YBumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 16142f458435bfb4da18ba26e2cb173e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _YTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: e07f5eb34fc7a014f95f965b04e6de92, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _ZBumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 16142f458435bfb4da18ba26e2cb173e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _ZTexture
+      second:
+        m_Texture: {fileID: 2800000, guid: e07f5eb34fc7a014f95f965b04e6de92, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: color_map
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: cone_relief_map
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: normal_map_x
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: normal_map_y
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: quad_depth_map
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: quadcone_relief_map
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: relaxedcone_relief_map
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - first:
+        name: _ColorPower
+      second: 1
+    - first:
+        name: _ColorPowerA
+      second: 1
+    - first:
+        name: _ColorPowerB
+      second: 1
+    - first:
+        name: _ColorPowerG
+      second: 1
+    - first:
+        name: _ColorPowerN
+      second: 1
+    - first:
+        name: _ColorPowerR
+      second: 1
+    - first:
+        name: _ColorPowerRN
+      second: 1
+    - first:
+        name: _ColorPowerV
+      second: 1
+    - first:
+        name: _ColorPowerWall
+      second: 1
+    - first:
+        name: _Cutoff
+      second: 0
+    - first:
+        name: _FloorPower
+      second: 1
+    - first:
+        name: _FloorScaleD
+      second: 1
+    - first:
+        name: _Height
+      second: -0.47
+    - first:
+        name: _Parallax
+      second: 0.02
+    - first:
+        name: _PowerV
+      second: 0.5
+    - first:
+        name: _Shininess
+      second: 0.52488935
+    - first:
+        name: _TexPower
+      second: 10
+    - first:
+        name: _TexPowerN
+      second: 0
+    - first:
+        name: _Tile
+      second: 2.76
+    - first:
+        name: _TransitionScaleD
+      second: 10
+    - first:
+        name: _TransitionStartD
+      second: 100
+    - first:
+        name: _TriplanarFrequency
+      second: 0.2
+    - first:
+        name: _WallScaleD
+      second: 1
+    - first:
+        name: _useAlpha
+      second: 1
+    - first:
+        name: depth
+      second: 0.1
+    - first:
+        name: shine
+      second: 32
+    - first:
+        name: tile
+      second: 1
+    m_Colors:
+    - first:
+        name: _Color
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _DataA
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataB
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataBumpD
+      second: {r: 1.33, g: 0.66, b: 1.33, a: 0.66}
+    - first:
+        name: _DataG
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataN
+      second: {r: 0.04, g: 0, b: 1, a: 0}
+    - first:
+        name: _DataNV
+      second: {r: 1, g: 0, b: 1, a: 0}
+    - first:
+        name: _DataR
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataRN
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataV
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataWall
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _DataWallN
+      second: {r: 1, g: 0, b: 0, a: 1}
+    - first:
+        name: _FloorColorA
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _FloorColorB
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _FloorColorG
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _FloorColorN
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _FloorColorR
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _PerturbationsV
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _SpecColor
+      second: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - first:
+        name: _WallColor
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: ambient_color
+      second: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    - first:
+        name: diffuse_color
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: lightpos
+      second: {r: -10, g: 10, b: -10, a: 1}
+    - first:
+        name: specular_color
+      second: {r: 0.75, g: 0.75, b: 0.75, a: 1}

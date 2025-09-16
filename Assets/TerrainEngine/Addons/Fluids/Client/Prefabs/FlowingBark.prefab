@@ -1,0 +1,396 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 33: {fileID: 3300000}
+  - 136: {fileID: 13600000}
+  - 23: {fileID: 2300000}
+  - 114: {fileID: 11400000}
+  - 114: {fileID: 11400004}
+  m_Layer: 0
+  m_Name: FlowingBark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &100002
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400002}
+  - 114: {fileID: 11400002}
+  m_Layer: 0
+  m_Name: SplashPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &100004
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400004}
+  - 114: {fileID: 11400006}
+  m_Layer: 0
+  m_Name: SplashPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: .707106829, y: 0, z: 0, w: .707106829}
+  m_LocalPosition: {x: 10336.0107, y: 10025.2881, z: 10715.2129}
+  m_LocalScale: {x: .300000012, y: 1, z: .300000012}
+  m_Children:
+  - {fileID: 400004}
+  - {fileID: 400002}
+  m_Father: {fileID: 0}
+--- !u!4 &400002
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100002}
+  m_LocalRotation: {x: 0, y: -.4226183, z: 0, w: .906307817}
+  m_LocalPosition: {x: 0, y: .977539182, z: -3.88439105e-07}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 400000}
+--- !u!4 &400004
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100004}
+  m_LocalRotation: {x: 0, y: -.4226183, z: 0, w: .906307817}
+  m_LocalPosition: {x: 0, y: -1.00390637, z: 3.98916484e-07}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 400000}
+--- !u!23 &2300000
+Renderer:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_LightmapIndex: 255
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: 9a4f4cfdf13de0a44af0db736366b4f8, type: 2}
+  m_SubsetIndices: 
+  m_StaticBatchRoot: {fileID: 0}
+  m_UseLightProbes: 0
+  m_LightProbeAnchor: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortingLayerID: 0
+--- !u!33 &3300000
+MeshFilter:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b99f065c9dc75e849b349251d8050083, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  density: 700
+  slicesPerAxis: 2
+  isConcave: 0
+  voxelsLimit: 16
+  DestroyIfNoTerrain: 1
+  TObject: {fileID: 0}
+--- !u!114 &11400002
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cedda408dfeba62438a92770b4005391, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Water Splash
+  Events:
+  - Name: On Enter Water
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: 24ffe9ddc180fb44e8607c2cd28c74d7, type: 2}
+    DisactiveTime: 2
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: 0
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 0
+    FollowTerriainHeight: 1
+    IsActive: 0
+    OnlyOneObject: 0
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnMoveWater
+    TriggerTypes: 4
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: d9cb3cc853088174990747b32cf2f64f, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: .300000012
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: .300000012
+    UpdateDisableInterval: .5
+    FollowParent: 0
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 2
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnStayWater
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: ddf577ebe3f801549816185ce0698abf, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 1
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+--- !u!114 &11400004
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e338e570834b3d54780b45e3850a057c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  minScale: 1
+  maxScale: 4
+--- !u!114 &11400006
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cedda408dfeba62438a92770b4005391, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: Water Splash
+  Events:
+  - Name: On Enter Water
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: 24ffe9ddc180fb44e8607c2cd28c74d7, type: 2}
+    DisactiveTime: 2
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: 0
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 0
+    FollowTerriainHeight: 1
+    IsActive: 0
+    OnlyOneObject: 0
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnMoveWater
+    TriggerTypes: 4
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: d9cb3cc853088174990747b32cf2f64f, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: .300000012
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: .300000012
+    UpdateDisableInterval: .5
+    FollowParent: 0
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 2
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+  - Name: OnStayWater
+    TriggerTypes: 1
+    SwitchType: 8
+    Obj: {fileID: 100004, guid: ddf577ebe3f801549816185ce0698abf, type: 2}
+    DisactiveTime: 0
+    Mono: {fileID: 0}
+    OnEvent:
+      Objects: []
+      GoToInvertState: []
+      MonoToInvertState: []
+      CamToInvertState: []
+      LightToInvertState: []
+      GravityToIntertState: []
+    TypeComparator: 1
+    Type: 4
+    MinVolume: 0
+    MaxVolume: 9999
+    PreviousType: -1
+    MinDistanceForActive: 0
+    UpdateActiveInterval: 0
+    MinDistanceForDisable: 0
+    UpdateDisableInterval: 0
+    FollowParent: 1
+    FollowTerriainHeight: 0
+    IsActive: 0
+    OnlyOneObject: 1
+    DestroyTimeAfterDisable: 0
+    CreatedObject: {fileID: 0}
+    LastActiveCheck: {x: 0, y: 0, z: 0}
+    LastDisableCheck: {x: 0, y: 0, z: 0}
+    NextActiveUpdate: 0
+    NextDisableUpdate: 0
+    IsEnabled: 0
+--- !u!136 &13600000
+CapsuleCollider:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  m_Radius: .500000119
+  m_Height: 2
+  m_Direction: 1
+  m_Center: {x: 5.96046448e-08, y: 0, z: -8.94069672e-08}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1
